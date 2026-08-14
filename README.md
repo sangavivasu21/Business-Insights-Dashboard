@@ -72,10 +72,13 @@ The final dashboard combines all visualizations into a single interactive view f
 👉 **View the Interactive Dashboard:**  
 https://public.tableau.com/app/profile/sangavi.a5053/viz/BusinessInsightsDashboard_17866911941170/BusinessInsightsDashboard#1
 
+✅ Conclusion
 
-📷 Dashboard Preview
+The **Sales360 — Business Insights Dashboard** provides a clear and interactive view of the business sales data. The analysis highlights differences in sales across product categories, customer types, genders, and cities. The visualizations make it easier to identify high-performing categories, understand customer purchasing patterns, and observe geographic sales performance.
 
-![Sales360 Dashboard](dashboard.png)
+Overall, the dashboard demonstrates how **Tableau can transform raw business data into meaningful visual insights** that support better analysis and data-driven business decisions.
+
+
 
 👩‍💻 Project Created By
 
